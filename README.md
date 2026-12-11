@@ -1,8 +1,10 @@
-# Sarder Rafee Musabbir | Research & Engineering Studio
+# Sarder Rafee Musabbir | Research & Engineering Studio v2.1 — Neural Systems Edition
 
 A personal, static multi-page portfolio designed for GitHub Pages at https://rafeemusabbir.github.io/. Modern scientific theme, horizontal desktop navigation, accessible mobile menu, light/dark display, and no runtime framework, server, analytics, or API credentials.
 
 ## Release contents
+- Reconstructed dark scientific homepage with a six-node Canvas network, 12 curved signal pathways, branching filaments, relay pulses, native node buttons, context links, pause/resume, reduced-motion support and offscreen suspension. All 23 non-home pages and original shared assets remain byte-identical to v2.0. The dark homepage hero remains dark in light display mode; the rest of the page adapts.
+- Use the four-file patch for an already deployed v2.0 site. See DEPLOYMENT.md.
 - 24 current HTML pages: home, profile/printable summary, eight engineering project detail pages, three research detail pages, six selected public publications, interactive lab, California atlas, technical notes and contact.
 - Three educational browser calculators: mobility scenario accounting, annual emissions difference and first-hit risk. Each has explicit equations, reset and CSV output. These are not the complete project engines or official agency tools.
 - Census Bureau 2020 population, land area and geographic centroids for all 58 California counties, with sortable indicator rankings, filtering, point map, keyboard selection and source CSV. No county boundary geometry or observed VMT/emissions series.

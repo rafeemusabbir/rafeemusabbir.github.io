@@ -1,14 +1,12 @@
-# v2.0 milestone status
+# v2.1 — Neural Systems Edition
 
-| Milestone | Delivered | Qualification |
-|---|---|---|
-| M2.1 | 24 pages, shared assets, original v1.0 archive | Live repo snapshot unavailable; archive matches delivered v1 ZIP |
-| M2.2 | Modern scientific theme, top navigation, mobile menu, theme switch | Tested isolated Chromium layouts 360–1920px on 6 key pages; no physical-device test |
-| M2.3 | Selected profile, career timeline, printable and text-downloadable summary | Full CV requires user-supplied approved CV |
-| M2.4 | 8 engineering project pages | No proprietary or operational software included |
-| M2.5 | 3 research themes and 6 sourced publications | Bibliography is selected, not comprehensive |
-| M2.6 | 3 working calculators with boundary checks and CSV | Educational identities, not calibrated full models |
-| M2.7 | 58-county atlas, 3 indicators, point map and CSV | Historical population/area/density; no polygons or travel/emissions layers |
-| M2.8 | Static SEO, accessibility features, tests, CI, deployment guide | 788 isolated/static checks passed; real HTTP/CI, Lighthouse and production deployment pending |
+- M2.1.1: modern dark scientific homepage, horizontal navigation and responsive hero.
+- M2.1.2: Canvas 2D neural pathways, cached filaments and wave mesh, six semantic nodes.
+- M2.1.3: traveling signal particles with tails, relay propagation on arrival, capped particle count.
+- M2.1.4: native focusable buttons with contextual title, explanation and destination; selecting nodes triggers a pulse when running.
+- M2.1.5: four domain cards, preserved selected engineering projects and publication content.
+- M2.1.6: device-pixel-ratio capped at 2, animation stops offscreen or when the tab is hidden; native mobile navigation and 44px minimum node targets.
+- M2.1.7: 837 static/isolated Chromium test assertions passed; node containment, no overlap, pixel movement/freeze, reduced motion, keyboard and mobile selection, links, existing application regressions. See tests/results.json. Full HTTP, CSP, device and Lighthouse validation pending.
+- M2.1.8: static GitHub Pages release and four-file homepage patch; no new backend or external runtime dependencies.
 
-Review content before publishing. Existing live site remains unchanged until you push the release.
+Baseline verification: 43 existing v2.0 files unchanged, including all 23 non-home pages, shared styles/scripts, dataset and v1.0 archive. See tests/preservation.json. No authenticated live-repository modification performed. The animation is a conceptual network, not a scientific simulation of neural tissue or empirical signal data.
