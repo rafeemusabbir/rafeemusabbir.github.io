@@ -1,4 +1,4 @@
-# Sarder Rafee Musabbir | Research & Engineering Studio v2.0
+# Sarder Rafee Musabbir | Research & Engineering Studio
 
 A personal, static multi-page portfolio designed for GitHub Pages at https://rafeemusabbir.github.io/. Modern scientific theme, horizontal desktop navigation, accessible mobile menu, light/dark display, and no runtime framework, server, analytics, or API credentials.
 
