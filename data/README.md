@@ -1,0 +1,4 @@
+# California county demographic data
+Source: U.S. Census Bureau TIGERweb, State of California Counties — 2020 Census: https://tigerweb.geo.census.gov/tigerwebmain/Files/bas26/tigerweb_bas26_county_2020_tab20_ca.html
+
+Transcribed 58 records. Total population reconciles to 39,538,223 (2020 decennial Census). The reference population is the 2020 enumeration, not a current estimate. Coordinates and land area are the values in the linked TIGERweb table. `fips` = GEOID (5-digit string), `county` = BASENAME, `population` = POP100, `land_m2` = AREALAND, `lat` = CENTLAT, `lon` = CENTLON. Derived land area km² = land_m2/1e6; density = population/land km². Centroids may lie outside land polygons. No boundary shapes are supplied; the point map is a geographic coordinate plot. `counties.js` is a bundled version of the CSV for offline static use. No VMT, employment, emissions, or accessibility observations are included in this release.

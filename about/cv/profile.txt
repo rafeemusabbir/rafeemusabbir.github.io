@@ -1,0 +1,21 @@
+Sarder Rafee Musabbir
+Transportation systems engineering | research | policy analytics
+
+2023–present: Air Resources Engineer, California Air Resources Board.
+2023: Doctoral research, University of California, Davis; dissertation: Autonomous Vehicle Interaction with Pedestrians in Urban Environment: A Game Theoretic Framework.
+
+Areas: Transportation modeling, traffic operations, emissions accounting, data analytics, dynamic games, strategic AI governance.
+
+Selected publications:
+2025: Brief: The Costs and Gains of Raising Truck Speed Limits — https://doi.org/10.7922/G29C6VST
+2023: Autonomous Vehicle Interaction with Pedestrians in Urban Environment: A Game Theoretic Framework — https://escholarship.org/uc/item/51d62863
+2023: Assessing the Economic Impact of Speed Limit Changes on Safety and Mobility in California — https://doi.org/10.7922/G2NK3CCP
+2021: Raising Truck Speed Limits in California Could Increase Mobility But May Also Increase Crashes — https://escholarship.org/uc/item/3nn0h648
+2020: Assessing the Safety Implication of Alternative Speed Limits in California — https://itspubs.ucdavis.edu/publication_detail.php?id=3237
+2020: Safety Effects of the Yellow Light Border (YPB) Pedestrian Signal: An Evaluation — https://itspubs.ucdavis.edu/publication_detail.php?id=3881
+
+GitHub: https://github.com/rafeemusabbir
+ORCID: https://orcid.org/0000-0003-2433-8535
+Portfolio: https://rafeemusabbir.github.io/
+
+Selected professional summary, not a complete or formally verified CV.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /tests/
+Sitemap: https://rafeemusabbir.github.io/sitemap.xml
